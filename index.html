@@ -89,7 +89,7 @@
               "name": "What are your payment terms?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "We operate on a transparent 50% deposit to kick off architectural development and design, with the remaining 50% due upon final sign-off and live deployment. We accept direct Paystack checkout, local bank transfers (NGN), and USD cards/crypto."
+                "text": "Build fees are a one-time investment (payable upfront via Paystack checkout or 50% deposit / 50% on launch for custom builds). Every package includes your first 30 days of hosting and care free. After Month 1, optional monthly growth and care retainers start at $25/mo (₦37,500) for Landing Page Sprints and $55/mo (₦82,500) for Full Business Engines. We accept Paystack, NGN bank transfers, USD cards, and crypto."
               }
             },
             {
@@ -102,10 +102,10 @@
             },
             {
               "@type": "Question",
-              "name": "What if I need updates or maintenance post-launch?",
+              "name": "What happens after Month 1 if I need updates or maintenance?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Every package comes with a dedicated post-launch support window for fine-tuning. We also offer affordable monthly optimization and SEO maintenance retainers to keep your pipelines running smoothly."
+                "text": "Your first 30 days of managed hosting, SSL, and post-launch support are completely included. After Month 1, you can stay hands-free with our optional Care & SEO Retainers ($25/mo for Sprint or $55/mo for Business Engine), or decline the retainer and receive a full handoff of your source files to host independently at $0/mo."
               }
             }
           ]
@@ -427,7 +427,7 @@
       <section id="pricing" class="py-24 px-4 md:px-6 max-w-7xl mx-auto">
         <div class="text-center max-w-3xl mx-auto mb-10">
           <h2 class="text-3xl sm:text-4xl font-extrabold text-navy">Straightforward Investment Options</h2>
-          <p class="text-gray-600 mt-3 text-base">Select the package designed for your current stage of growth.</p>
+          <p class="text-gray-600 mt-3 text-base">One-time build ownership paired with optional monthly growth &amp; care retainers.</p>
           
           <!-- Currency Toggle Switch -->
           <div class="mt-8 inline-flex items-center bg-gray-100 p-1.5 rounded-xl border border-gray-200 shadow-inner">
@@ -442,20 +442,28 @@
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
           
-          <!-- Tier 1 ($130 / ₦195,000) with Direct Paystack Link -->
+          <!-- Tier 1 ($130 / ₦195,000 + $25/mo Optional Care Plan) -->
           <div class="bg-white p-8 rounded-2xl border border-gray-200 flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow">
             <div>
               <h3 class="font-bold text-xl text-navy">Landing Page Sprint</h3>
               <div class="my-4">
                 <span id="tier1Price" class="text-4xl font-extrabold text-navy transition-all duration-300">$130</span>
-                <span class="text-xs text-gray-500 font-semibold uppercase tracking-wider block mt-1">One-time investment</span>
+                <span class="text-xs text-gray-500 font-semibold uppercase tracking-wider block mt-1">One-time build fee</span>
+                <div class="mt-2.5 inline-block bg-gray-100 border border-gray-200 rounded-lg px-3 py-1.5">
+                  <span class="text-xs font-bold text-navy">+ <span id="tier1Monthly">$25/mo</span> Care Plan</span>
+                  <span class="block text-[11px] text-gray-500">Optional after 30 days free (or full file handoff)</span>
+                </div>
               </div>
-              <p class="text-xs text-gray-500 mb-6">Designed for product launches & single-service ads.</p>
+              <p class="text-xs text-gray-500 mb-6">Designed for product launches &amp; single-service ads.</p>
               <ul class="text-sm text-gray-600 space-y-3 mb-8">
                 <li class="flex items-center gap-2"><span class="text-gold font-bold">✓</span> 1 High-Converting Landing Page</li>
-                <li class="flex items-center gap-2"><span class="text-gold font-bold">✓</span> WhatsApp & Calendly Integration</li>
+                <li class="flex items-center gap-2"><span class="text-gold font-bold">✓</span> WhatsApp &amp; Calendly Integration</li>
                 <li class="flex items-center gap-2"><span class="text-gold font-bold">✓</span> Mobile-First Responsive Design</li>
                 <li class="flex items-center gap-2"><span class="text-gold font-bold">✓</span> 24-48 Hour Rapid Delivery</li>
+                <li class="flex items-start gap-2 pt-2 border-t border-gray-100 text-xs text-gray-500">
+                  <span class="text-gold font-bold">★</span> 
+                  <span><strong>After Month 1:</strong> Stay managed with hosting, SSL &amp; 2 content edits/mo, or take 100% of your files at $0/mo.</span>
+                </li>
               </ul>
             </div>
             <a 
@@ -471,22 +479,30 @@
             </a>
           </div>
 
-          <!-- Tier 2 ($270 / ₦405,000 - Highlighted with Paystack Checkout) -->
+          <!-- Tier 2 ($270 / ₦405,000 + $55/mo SEO & Growth Retainer - Highlighted) -->
           <div class="bg-navy text-white p-8 rounded-2xl border-2 border-gold flex flex-col justify-between shadow-2xl relative transform md:-translate-y-2">
             <span class="absolute -top-3 left-1/2 -translate-x-1/2 bg-gold text-navy text-xs font-extrabold uppercase py-1 px-4 rounded-full">Most Popular</span>
             <div>
               <h3 class="font-bold text-xl text-white">Full Business Engine</h3>
               <div class="my-4">
                 <span id="tier2Price" class="text-4xl font-extrabold text-gold transition-all duration-300">$270</span>
-                <span class="text-xs text-gray-400 font-semibold uppercase tracking-wider block mt-1">One-time investment</span>
+                <span class="text-xs text-gray-400 font-semibold uppercase tracking-wider block mt-1">One-time build fee</span>
+                <div class="mt-2.5 inline-block bg-navy-light border border-gold/40 rounded-lg px-3 py-1.5">
+                  <span class="text-xs font-bold text-gold">+ <span id="tier2Monthly">$55/mo</span> SEO &amp; Growth Retainer</span>
+                  <span class="block text-[11px] text-gray-300">First 30 days included free</span>
+                </div>
               </div>
               <p class="text-xs text-gray-400 mb-6">Complete authority site for established service providers.</p>
               <ul class="text-sm text-gray-300 space-y-3 mb-8">
                 <li class="flex items-center gap-2"><span class="text-gold font-bold">✓</span> Up to 5 Custom Pages (Home, Services, etc.)</li>
                 <li class="flex items-center gap-2"><span class="text-gold font-bold">✓</span> Advanced Local SEO Optimization</li>
-                <li class="flex items-center gap-2"><span class="text-gold font-bold">✓</span> Live Chat & Lead Capture Pipeline</li>
+                <li class="flex items-center gap-2"><span class="text-gold font-bold">✓</span> Live Chat &amp; Lead Capture Pipeline</li>
                 <li class="flex items-center gap-2"><span class="text-gold font-bold">✓</span> Google Search Console Setup</li>
-                <li class="flex items-center gap-2"><span class="text-gold font-bold">✓</span> Priority Revisions & Support</li>
+                <li class="flex items-center gap-2"><span class="text-gold font-bold">✓</span> Priority Revisions &amp; Support</li>
+                <li class="flex items-start gap-2 pt-2 border-t border-gray-700 text-xs text-gray-300">
+                  <span class="text-gold font-bold">★</span> 
+                  <span><strong>Monthly Retainer:</strong> Local SEO &amp; GBP ranking upkeep, monthly analytics &amp; unlimited minor edits.</span>
+                </li>
               </ul>
             </div>
             <a 
@@ -502,20 +518,28 @@
             </a>
           </div>
 
-          <!-- Tier 3 (Custom) -->
+          <!-- Tier 3 (Custom + From $120/mo Dedicated SLA) -->
           <div class="bg-white p-8 rounded-2xl border border-gray-200 flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow">
             <div>
               <h3 class="font-bold text-xl text-navy">Custom Web Architecture</h3>
               <div class="my-4">
                 <span class="text-4xl font-extrabold text-navy">Custom</span>
-                <span class="text-xs text-gray-500 font-semibold uppercase tracking-wider block mt-1">Tailored Scope & Retainer</span>
+                <span class="text-xs text-gray-500 font-semibold uppercase tracking-wider block mt-1">Tailored Project Scope</span>
+                <div class="mt-2.5 inline-block bg-gray-100 border border-gray-200 rounded-lg px-3 py-1.5">
+                  <span class="text-xs font-bold text-navy">+ From <span id="tier3Monthly">$120/mo</span> Dedicated SLA</span>
+                  <span class="block text-[11px] text-gray-500">Scalable infrastructure &amp; dev support</span>
+                </div>
               </div>
-              <p class="text-xs text-gray-500 mb-6">Tailored web applications, portals & database solutions.</p>
+              <p class="text-xs text-gray-500 mb-6">Tailored web applications, portals &amp; database solutions.</p>
               <ul class="text-sm text-gray-600 space-y-3 mb-8">
-                <li class="flex items-center gap-2"><span class="text-gold font-bold">✓</span> Custom SaaS & Client Portal Prototyping</li>
+                <li class="flex items-center gap-2"><span class="text-gold font-bold">✓</span> Custom SaaS &amp; Client Portal Prototyping</li>
                 <li class="flex items-center gap-2"><span class="text-gold font-bold">✓</span> Database Integration (Firestore/APIs)</li>
                 <li class="flex items-center gap-2"><span class="text-gold font-bold">✓</span> Payment Gateway Setup (Paystack/Stripe/Crypto)</li>
                 <li class="flex items-center gap-2"><span class="text-gold font-bold">✓</span> Comprehensive Tech Architecture</li>
+                <li class="flex items-start gap-2 pt-2 border-t border-gray-100 text-xs text-gray-500">
+                  <span class="text-gold font-bold">★</span> 
+                  <span><strong>Monthly Retainer:</strong> Database/API monitoring, security patches &amp; feature sprints.</span>
+                </li>
               </ul>
             </div>
             <a href="#contact" class="w-full text-center border-2 border-navy text-navy font-bold py-3 rounded-xl hover:bg-navy hover:text-white transition-colors text-sm">Book Strategy Call</a>
@@ -660,7 +684,7 @@
               </svg>
             </button>
             <div class="faq-content hidden px-6 pb-4 text-xs md:text-sm text-gray-600 leading-relaxed border-t border-gray-100 pt-3">
-              We operate on a transparent <strong>50% deposit</strong> to kick off architectural development and design, with the remaining <strong>50% due upon final sign-off</strong> and live deployment. We accept direct Paystack checkout, local bank transfers (NGN), and USD cards/crypto.
+              Build fees are a one-time investment (payable upfront via instant Paystack checkout, or a <strong>50% deposit / 50% upon sign-off</strong> for custom builds). Every package includes your <strong>first 30 days of hosting and care free</strong>, with optional monthly retainers starting in Month 2. We accept Paystack, local bank transfers (NGN), USD cards, and crypto.
             </div>
           </div>
 
@@ -678,13 +702,13 @@
 
           <div class="border border-gray-200 rounded-xl overflow-hidden bg-white shadow-sm transition-all">
             <button class="faq-toggle w-full px-6 py-4 text-left flex justify-between items-center focus:outline-none" aria-expanded="false">
-              <span class="font-bold text-navy text-sm md:text-base">What if I need updates or maintenance post-launch?</span>
+              <span class="font-bold text-navy text-sm md:text-base">What happens after Month 1 if I need updates or maintenance?</span>
               <svg class="faq-icon w-5 h-5 text-gold transform transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
               </svg>
             </button>
             <div class="faq-content hidden px-6 pb-4 text-xs md:text-sm text-gray-600 leading-relaxed border-t border-gray-100 pt-3">
-              Every package comes with a dedicated post-launch support window for fine-tuning. We also offer affordable monthly optimization and SEO maintenance retainers to keep your pipelines running smoothly.
+              Your first 30 days of managed hosting, SSL, and post-launch support are completely included. After Month 1, you can choose between staying hands-free on our monthly retainers (<strong>$25/mo</strong> Care Plan for Landing Page Sprints or <strong>$55/mo</strong> SEO &amp; Growth Retainer for Full Business Engines) or declining the retainer for a 100% source-code handoff to host independently at <strong>$0/mo</strong>.
             </div>
           </div>
 
@@ -856,10 +880,25 @@
       const currNGN = document.getElementById('currNGN');
       const tier1Price = document.getElementById('tier1Price');
       const tier2Price = document.getElementById('tier2Price');
+      const tier1Monthly = document.getElementById('tier1Monthly');
+      const tier2Monthly = document.getElementById('tier2Monthly');
+      const tier3Monthly = document.getElementById('tier3Monthly');
 
       const prices = {
-        USD: { tier1: '$130', tier2: '$270' },
-        NGN: { tier1: '₦195,000', tier2: '₦405,000' }
+        USD: { 
+          tier1: '$130', 
+          tier2: '$270',
+          tier1Mo: '$25/mo',
+          tier2Mo: '$55/mo',
+          tier3Mo: '$120/mo'
+        },
+        NGN: { 
+          tier1: '₦195,000', 
+          tier2: '₦405,000',
+          tier1Mo: '₦37,500/mo',
+          tier2Mo: '₦82,500/mo',
+          tier3Mo: '₦180,000/mo'
+        }
       };
 
       currUSD.addEventListener('click', () => {
@@ -867,6 +906,9 @@
         currNGN.className = "px-5 py-2 rounded-lg font-bold text-xs sm:text-sm transition-all text-gray-600 hover:text-navy";
         tier1Price.textContent = prices.USD.tier1;
         tier2Price.textContent = prices.USD.tier2;
+        tier1Monthly.textContent = prices.USD.tier1Mo;
+        tier2Monthly.textContent = prices.USD.tier2Mo;
+        tier3Monthly.textContent = prices.USD.tier3Mo;
       });
 
       currNGN.addEventListener('click', () => {
@@ -874,6 +916,9 @@
         currUSD.className = "px-5 py-2 rounded-lg font-bold text-xs sm:text-sm transition-all text-gray-600 hover:text-navy";
         tier1Price.textContent = prices.NGN.tier1;
         tier2Price.textContent = prices.NGN.tier2;
+        tier1Monthly.textContent = prices.NGN.tier1Mo;
+        tier2Monthly.textContent = prices.NGN.tier2Mo;
+        tier3Monthly.textContent = prices.NGN.tier3Mo;
       });
 
       // FAQ Accordion Handler
@@ -931,3 +976,4 @@
 
 </body>
 </html>
+
